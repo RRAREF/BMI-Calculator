@@ -4,7 +4,7 @@ import java.awt.event.*;
 
 public class BMICalculatorV4 {
     public static void main(String[] args) {
-        JFrame frame = new JFrame("BMI Calculator - Version 4.8 (Modern UI)");
+        JFrame frame = new JFrame("BMI Calculator");
 
         // 🎨 Gradient background using a custom JPanel
         JPanel backgroundPanel = new JPanel() {
